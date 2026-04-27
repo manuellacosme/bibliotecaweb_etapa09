@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    display: flex;
+    background-color: #FBFBFB;
+}
+
+.menu {
+    width: 200px;
+    background-color: white;
+    height: 100vh;
+    padding: 10px;
+}
+
+.link-menu {
+    text-decoration: none;
+    color: inherit;
+}
+
+.btn-menu {
+    width: 80%;
+    background-color: #B6B7B7;
+    color: white;
+    padding: 10px;
+    border: none;
+    font-weight: bold;
+    display: block;
+    margin: 0 auto;
+}
+
+.btn-opcao {
+    width: 100%;
+    background: transparent;
+    border: none;
+    padding: 10px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.btn-opcao:hover {
+    background-color: #ddd;
+}
+
+
+.conteudo {
+    flex: 1;
+    padding: 20px;
+}
+
+/* TABELA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td,
+th {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+td:last-child {
+    text-align: center;
+}
+
+h4 {
+    font-weight: normal;
+    font-size: 15px;
+}

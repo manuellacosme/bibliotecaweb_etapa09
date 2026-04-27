@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Livro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <div class="menu">
+
+        <a href="index.html" class="link-menu">
+            <button class="btn-menu">Menu</button>
+        </a>
+        <hr>
+
+        <a href="cadastrolivro.html"><button class="btn-opcao">📂 Cadastro de Livro</button></a>
+        <a href="clientes.html"><button class="btn-opcao">👤 Clientes</button></a>
+        <a href="emprestimos.html"><button class="btn-opcao">📑 Empréstimos</button></a>
+        <a href="reservas.html"><button class="btn-opcao">📌 Reservas</button></a>
+        <a href="configuracoes.html"><button class="btn-opcao">⚙️ Configurações</button></a>
+    </div>
+    
+    <!-- FIM DO MENU -->
+
+    <div class="conteudo">
+
+        <h2>Cadastro de Livro</h2>
+
+        <form id="formLivro" onsubmit="event.preventDefault()">
+            Nome: <input type="text" id="titulo"><br><br>
+            Autor: <input type="text" id="autor"><br><br>
+            Ano: <input type="number" id="ano"><br><br>
+            Quantidade: <input type="number" id="quantidade"><br><br>
+
+            <button type="button" onclick="cadastrarLivro()">Cadastrar</button>
+        </form>
+
+        <h3>Livros Cadastrados</h3>
+
+        <table id="tabelaLivros">
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>Ano</th>
+                    <th>Quantidade<br>Cadastrada</th>
+                    <th>Quantidade<br>Emprestada</th>
+                    <th>Quantidade<br>Reservada</th>
+                    <th>Editar/Excluir</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <div id="modalLivro"
+            style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:#000000aa;">
+            <div style="background:white; padding:20px; width:300px; margin:10% auto; border-radius:10px;">
+
+                <h3>Editar Livro</h3>
+
+                Nome:
+                <input type="text" id="editTitulo"><br><br>
+
+                Autor:
+                <input type="text" id="editAutor"><br><br>
+
+                Ano:
+                <input type="number" id="editAno"><br><br>
+
+                Quantidade:
+                <input type="number" id="editQuantidade"><br><br>
+
+                <button onclick="salvarLivroEditado()">Salvar</button>
+                <button onclick="fecharModalLivro()">Cancelar</button>
+
+            </div>
+        </div>
+
+    </div>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

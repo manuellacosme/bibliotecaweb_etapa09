@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Reservas</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+
+        <!-- MENU -->
+        <div class="menu">
+
+            <a href="index.html" class="link-menu">
+                <button class="btn-menu">Menu</button>
+            </a>
+            <hr>
+
+            <a href="cadastrolivro.html"><button class="btn-opcao">📂 Cadastro de Livro</button></a>
+            <a href="clientes.html"><button class="btn-opcao">👤 Clientes</button></a>
+            <a href="emprestimos.html"><button class="btn-opcao">📑 Empréstimos</button></a>
+            <a href="reservas.html"><button class="btn-opcao">📌 Reservas</button></a>
+            <a href="configuracoes.html"><button class="btn-opcao">⚙️ Configurações</button></a>
+        </div>
+
+        <!-- FIM DO MENU -->
+
+        <!-- CONTEÚDO -->
+        <div class="conteudo">
+
+            <h2>Reservas</h2>
+
+            Cliente:
+            <select id="clienteId"></select><br><br>
+
+            Livro:
+            <select id="livroId"></select><br><br>
+
+            <button onclick="reservar()">Reservar</button>
+
+            <br><br>
+
+            <h4><strong>AVISO:</strong> A quantidade da reserva pode ser superior a quantidade em estoque.</h4>
+
+            <br>
+            
+            <h3>Lista</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nº</th>
+                        <th>Cliente</th>
+                        <th>Livro</th>
+                        <th>Status</th>
+                        <th>Excluir</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaReservas"></tbody>
+            </table>
+
+        </div>
+
+        <script src="js/script.js"></script>
+
+    </body>
+
+</html>

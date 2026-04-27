@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <div class="menu">
+
+        <a href="index.html" class="link-menu">
+            <button class="btn-menu">Menu</button>
+        </a>
+        <hr>
+
+        <a href="cadastrolivro.html"><button class="btn-opcao">📂 Cadastro de Livro</button></a>
+        <a href="clientes.html"><button class="btn-opcao">👤 Clientes</button></a>
+        <a href="emprestimos.html"><button class="btn-opcao">📑 Empréstimos</button></a>
+        <a href="reservas.html"><button class="btn-opcao">📌 Reservas</button></a>
+        <a href="configuracoes.html"><button class="btn-opcao">⚙️ Configurações</button></a>
+    </div>
+    
+    <!-- FIM DO MENU -->
+
+    <!-- CONTEÚDO -->
+    <div class="conteudo">
+
+        <h2>Clientes</h2>
+
+        Nome: <input type="text" id="nomeCliente"><br><br>
+        CPF: <input type="text" id="cpfCliente"><br><br>
+        E-mail: <input type="email" id="emailCliente"><br><br>
+        Telefone: <input type="text" id="telefoneCliente"><br><br>
+
+        <button onclick="cadastrarCliente()">Cadastrar</button><br><br>
+
+        <h3>Lista de Clientes</h3>
+
+        <table id="tabelaClientes">
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>CPF</th>
+                    <th>E-mail</th>
+                    <th>Telefone</th>
+                    <th>Editar/Excluir</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+    </div>
+
+    <div id="modalEditar" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:#00000088;">
+
+        <div style="background:#fff; padding:20px; width:300px; margin:100px auto; border-radius:10px;">
+
+            <h3>Editar Cliente</h3>
+
+            Nome:<br>
+            <input type="text" id="editNome"><br><br>
+
+            CPF:<br>
+            <input type="text" id="editCpf"><br><br>
+
+            E-mail:<br>
+            <input type="email" id="editEmail"><br><br>
+
+            Telefone:<br>
+            <input type="text" id="editTelefone"><br><br>
+
+            <button type="button" onclick="salvarEdicao()">Finalizar</button>
+            <button type="button" onclick="fecharModal()">Cancelar</button>
+
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
